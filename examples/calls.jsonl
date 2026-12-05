@@ -1,0 +1,10 @@
+{"call_id":101,"seq":0,"event":"start"}
+{"call_id":101,"seq":1,"event":"verified"}
+{"call_id":101,"seq":2,"event":"consent_granted"}
+{"call_id":101,"seq":3,"event":"payment"}
+{"call_id":101,"seq":4,"event":"end"}
+{"call_id":102,"seq":0,"event":"start"}
+{"call_id":102,"seq":1,"event":"human_requested"}
+{"call_id":102,"seq":2,"event":"handoff_complete"}
+{"call_id":102,"seq":3,"event":"disclose"}
+{"call_id":102,"seq":4,"event":"end"}
